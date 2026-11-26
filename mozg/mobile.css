@@ -1,0 +1,35 @@
+@font-face { font-family: Manrope; font-style: normal; font-display: swap; font-weight: 400; src: url("assets/manrope-cyrillic-400-normal.woff2") format("woff2"); unicode-range: U+0400-04FF, U+2116; }
+@font-face { font-family: Manrope; font-style: normal; font-display: swap; font-weight: 400; src: url("assets/manrope-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Manrope; font-style: normal; font-display: swap; font-weight: 700 800; src: url("assets/manrope-cyrillic-800-normal.woff2") format("woff2"); unicode-range: U+0400-04FF, U+2116; }
+@font-face { font-family: Manrope; font-style: normal; font-display: swap; font-weight: 700 800; src: url("assets/manrope-latin-800-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+body, .hero h1, .section-heading h2, .content-section h2, .meeting-copy h2, .number-list article>b, .poster-content h2 { font-family: Manrope, Arial, sans-serif; }
+.hero h1, .poster-content h2 { font-weight: 800; }
+.section-heading h2, .content-section h2, .meeting-copy h2 { font-weight: 700; }
+.poster { min-height: 0; overflow: visible; background: transparent; }
+.poster img { position: static; display: block; width: 100%; height: auto; object-fit: contain; }
+.hero { padding-bottom: 0; align-items: end; }
+.hero-copy { padding-bottom: 65px; }
+.hero-photo { aspect-ratio: 789 / 1019; max-height: none; overflow: visible; background: transparent; align-self: end; }
+.hero-photo img { display: block; object-fit: contain; object-position: center bottom; mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%); }
+.check-result { margin-top: 34px; padding: 22px 26px; border-left: 4px solid #ba853d; background: #eaece3; }
+.check-result p { margin: 8px 0 0; }
+.check-result #check-result-text { font-size: 21px; font-weight: 700; line-height: 1.45; }
+.choline-grid > div { align-items: center; justify-content: flex-start; }
+.choline-grid > div > span:not(.food-icon) { flex: 1; min-width: 0; }
+.choline-grid .food-icon { flex: none; width: 28px; font-size: 22px; line-height: 1; text-align: center; }
+.simple-list { list-style: none; padding-left: 0; }
+.simple-list li { position: relative; padding: 7px 0 7px 38px; }
+.simple-list li::before { content: "×"; position: absolute; left: 0; top: 6px; color: #a86637; font-size: 30px; font-weight: 800; line-height: 1; }
+.diary-row { min-height: 64px; align-items: end; border-bottom: 0; }
+.diary-blank { display: block; min-height: 38px; border-bottom: 1px solid #8d9c88; }
+.club-ending .button { margin-top: 16px; }
+.club-banner { display: block; width: 100%; height: auto; margin-top: 28px; }
+.hero-photo img, .poster img, .club-banner { border-radius: 12px; }
+.button { border-radius: 8px; }
+@media (max-width: 800px) {
+  .hero-copy { padding-bottom: 0; }
+  .hero-photo { order: 0; aspect-ratio: 789 / 1019; max-height: none; }
+}
+@media (max-width: 520px) {
+  .club-ending .button { width: 100%; gap: 10px; padding-inline: 16px; font-size: 13px; }
+}

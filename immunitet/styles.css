@@ -52,6 +52,17 @@ html[data-theme=dark]{--chart-bg:#27352b;--stat-connector:#F3EEE4}
 .stat-feature .stat .source{margin:18px 0 0!important;padding-top:13px;border-top:1px solid var(--line);width:100%}
 @media(max-width:650px){.chapter p.source{font-size:12px}.chapter p.note{font-size:13px}.bars .barrow,.result-map .barrow{grid-template-columns:minmax(0,1fr) auto;gap:8px}.bars .barrow>span,.result-map .barrow>span{font-size:25px}.bars .barrow strong,.result-map .barrow strong{font-size:20px}.chart-heading{font-size:18px}.chart-unit{font-size:12px}.quiz-panel fieldset{padding:18px}.quiz-panel .quiz-card-title{font-size:34px;margin:5px 0 18px}.process{grid-template-columns:1fr;gap:6px;padding:14px}.process .process-node{min-height:52px;font-size:17px}.process .process-arrow{transform:rotate(90deg);height:24px}.stat-feature .stat>span{font-size:17px}#quiz-complete #reset{margin-left:0;width:100%}#p3 thead th{font-size:24px}}
 
+/* Participation offer: use the full card width and omit the portrait backdrop. */
+.offer-photo{min-height:0;background:var(--panel)}
+.offer-photo::before,.offer-photo::after{display:none}
+.offer-photo > :not(.button),.offer-photo .months,.offer-photo h3,.offer-photo > p{max-width:none}
+.offer-photo .statpair{max-width:none}
+.offer-photo .prices{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding:30px}
+.offer-photo .prices>div{min-width:0}
+.offer-photo .prices strong{font-size:clamp(54px,7vw,82px);white-space:nowrap}
+.offer-photo .button{width:100%;min-width:0}
+@media(max-width:650px){.offer-photo .prices{grid-template-columns:1fr;gap:18px;padding:22px}.offer-photo .prices strong{font-size:64px}}
+
 /* V6 photo-composed program and participation sections */
 .program-card-photo,
 .offer-photo{
@@ -160,3 +171,13 @@ html[data-theme=dark]{--chart-bg:#27352b;--stat-connector:#F3EEE4}
   .offer h3{font-size:24px;line-height:.98}
   .months p{font-size:15px;line-height:1.5}
 }
+
+/* The offer card is intentionally full-width and portrait-free. */
+.offer-photo{min-height:0;background:var(--panel)}
+.offer-photo::before,.offer-photo::after{display:none}
+.offer-photo > :not(.button),.offer-photo .months,.offer-photo h3,.offer-photo > p,.offer-photo .statpair{max-width:none}
+.offer-photo .prices{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding:28px;background:var(--paper);border:1px solid var(--line)}
+.offer-photo .prices>div{min-width:0}
+.offer-photo .prices strong{font-size:clamp(48px,6vw,76px);white-space:nowrap}
+.offer-photo .button{width:100%;min-width:0}
+@media(max-width:650px){.offer-photo .prices{grid-template-columns:1fr;gap:18px;padding:22px}.offer-photo .prices strong{font-size:64px}}
